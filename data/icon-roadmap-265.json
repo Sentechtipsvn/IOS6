@@ -1,0 +1,2052 @@
+{
+  "schema_version": 1,
+  "project": "iOS 6 Huyền Thoại",
+  "phase": "ICON_ROADMAP_PROPOSAL_NOT_A_RELEASE",
+  "date": "2026-11-24",
+  "counts": {
+    "apple_targets": 65,
+    "third_party_targets": 200,
+    "third_party_groups": 20,
+    "third_party_per_group": 10,
+    "total_unique_targets": 265
+  },
+  "device_target": "iPhone 7 Plus / iOS 15.8.8 / Dopamine rootless / SnowBoard",
+  "note": "Apple list includes optional/region/hardware-specific apps. Individual bundle IDs, App Store availability and redistributable-art rights must be validated separately. Proposed list is editorial selection not factual 1-200 popularity ranking.",
+  "apple_groups": [
+    {
+      "id": "A01",
+      "title": "Giao tiếp & hệ thống",
+      "apps": [
+        {
+          "name": "Phone",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Messages",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "FaceTime",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Contacts",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Mail",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Camera",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Photos",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Calendar",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Clock",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Settings",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "title": "Ứng dụng cơ bản",
+      "apps": [
+        {
+          "name": "Safari",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "App Store",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Maps",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Weather",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Notes",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Reminders",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Calculator",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Files",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Shortcuts",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Voice Memos",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "title": "Giải trí, thiết bị & cá nhân",
+      "apps": [
+        {
+          "name": "Music",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "iTunes Store",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Podcasts",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple TV",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Books",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Home",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Health",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Fitness",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Wallet",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Find My",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "title": "Tiện ích iPhone",
+      "apps": [
+        {
+          "name": "Compass",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Measure",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Magnifier",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Translate",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Passwords",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Journal",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Freeform",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Stocks",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Tips",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Watch",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "title": "Nội dung & sáng tạo của Apple",
+      "apps": [
+        {
+          "name": "Apple Games",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Music Classical",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple News",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Sports",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "GarageBand",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "iMovie",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Keynote",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Pages",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Numbers",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Image Playground",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "title": "Dịch vụ & nhà phát triển Apple",
+      "apps": [
+        {
+          "name": "Apple Store",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Support",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Invites",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Developer",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "TestFlight",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Research",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Configurator",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Classroom",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Final Cut Camera",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "AirPort Utility",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "title": "Ứng dụng Apple bổ sung (cần kiểm tra vùng)",
+      "apps": [
+        {
+          "name": "Logic Remote",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Music for Artists",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Business Essentials",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Shazam",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        },
+        {
+          "name": "Apple Health AI Study",
+          "status": "proposed",
+          "bundle_id": null,
+          "availability": "pending_review",
+          "asset_rights": "pending_review"
+        }
+      ]
+    }
+  ],
+  "third_party_groups": [
+    {
+      "id": "S01",
+      "title": "Mạng xã hội phổ biến",
+      "apps": [
+        {
+          "name": "Facebook",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Instagram",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "TikTok",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "X",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Threads",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Snapchat",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Pinterest",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Reddit",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "LinkedIn",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Locket",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Nhắn tin & cộng đồng",
+      "apps": [
+        {
+          "name": "Zalo",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Messenger",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Telegram",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "WhatsApp",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Discord",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Viber",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Signal",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "LINE",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "WeChat",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "BeReal",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "title": "Ngân hàng Việt Nam",
+      "apps": [
+        {
+          "name": "MB Bank",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Techcombank Mobile",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VCB Digibank",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "BIDV SmartBanking",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VietinBank iPay",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VPBank NEO",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "ACB ONE",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "TPBank Mobile",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "SACOMBANK PAY",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "MyVIB",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "Ví điện tử & tài chính",
+      "apps": [
+        {
+          "name": "MoMo",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "ZaloPay",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "ShopeePay",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VNPAY",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Viettel Money",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VNPT Money",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "PayPal",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Wise",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Cake by VPBank",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Finhay",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "title": "Game hành động & online",
+      "apps": [
+        {
+          "name": "Free Fire VN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Garena Liên Quân Mobile",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "PUBG Mobile VN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Call of Duty: Mobile VN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Garena Delta Force Vietnam",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Mobile Legends: Bang Bang",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Roblox VN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Minecraft",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Brawl Stars",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Stumble Guys",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "title": "Game giải trí & casual",
+      "apps": [
+        {
+          "name": "Block Blast!",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Candy Crush Saga",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Subway Surfers",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Royal Match",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Gardenscapes",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Homescapes",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Coin Master",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Township",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Pou",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Play Together VNG",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "title": "Game thể thao & chiến thuật",
+      "apps": [
+        {
+          "name": "FC Mobile VN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "eFootball",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Dream League Soccer",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Asphalt Legends",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Clash of Clans",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Clash Royale",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Genshin Impact",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Pokémon GO",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Plants vs. Zombies 2",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Chess.com",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "E01",
+      "title": "Mua sắm & thương mại",
+      "apps": [
+        {
+          "name": "Shopee",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Lazada",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Tiki",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Chợ Tốt",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Temu",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "SHEIN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "AliExpress",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Amazon Shopping",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Alibaba.com",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Taobao",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "Di chuyển, giao hàng & vận chuyển",
+      "apps": [
+        {
+          "name": "Grab",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "be",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Xanh SM",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Ahamove",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Lalamove",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "ShopeeFood",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "GHTK",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "GHN",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Viettel Post",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "J&T Express",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "title": "Video & truyền hình",
+      "apps": [
+        {
+          "name": "YouTube",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Netflix",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "FPT Play",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VTVgo",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VieON",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "iQIYI",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "WeTV",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Disney+",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Prime Video",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Twitch",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "title": "Nhạc, radio & podcast",
+      "apps": [
+        {
+          "name": "Spotify",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "YouTube Music",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Zing MP3",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "NhacCuaTui",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "SoundCloud",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Deezer",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "TIDAL",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Audiomack",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "TuneIn Radio",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Voiz FM",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "title": "Ảnh, thiết kế & video",
+      "apps": [
+        {
+          "name": "CapCut",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Canva",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Adobe Lightroom",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Snapseed",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VSCO",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Picsart",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "InShot",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VN Video Editor",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Meitu",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "B612",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "Trợ lý AI",
+      "apps": [
+        {
+          "name": "ChatGPT",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Gemini",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Claude",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Perplexity",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Grok",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "DeepSeek",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Poe",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Character.AI",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Dola",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "Văn phòng & quản lý việc",
+      "apps": [
+        {
+          "name": "Notion",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Trello",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Todoist",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft Word",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft Excel",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft PowerPoint",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Docs",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Sheets",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Slides",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft Teams",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "Đám mây & email",
+      "apps": [
+        {
+          "name": "Google Drive",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Photos",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Gmail",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft Outlook",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft OneDrive",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Dropbox",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "MEGA",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Proton Mail",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Box",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google One",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "title": "Bản đồ, du lịch & khách sạn",
+      "apps": [
+        {
+          "name": "Google Maps",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Waze",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "HERE WeGo",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Booking.com",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Agoda",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Traveloka",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Airbnb",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Trip.com",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Klook",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Skyscanner",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "title": "Học tập & ngôn ngữ",
+      "apps": [
+        {
+          "name": "Duolingo",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "ELSA Speak",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Quizlet",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Khan Academy",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Coursera",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Udemy",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Translate",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "TFlat",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Cake: Học tiếng Anh",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Photomath",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "title": "Sức khỏe & tập luyện",
+      "apps": [
+        {
+          "name": "Strava",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Nike Run Club",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "adidas Running",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "MyFitnessPal",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Fitbit",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Garmin Connect",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Samsung Health",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Flo",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Calm",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Sleep Cycle",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "title": "Công dân & viễn thông Việt Nam",
+      "apps": [
+        {
+          "name": "VNeID",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VssID",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "eTax Mobile",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "VNeTraffic",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "My Viettel",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "My VNPT",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "My MobiFone",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "EVNHCMC CSKH",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Petrolimex 2.0",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "iCPV TTHC",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    },
+    {
+      "id": "U01",
+      "title": "Tiện ích & jailbreak",
+      "apps": [
+        {
+          "name": "GitHub",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Speedtest by Ookla",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Documents by Readdle",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Adobe Acrobat Reader",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "1Password",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Bitwarden",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Google Authenticator",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Microsoft Authenticator",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "Filza",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        },
+        {
+          "name": "SnowBoard",
+          "status": "proposed",
+          "bundle_id": null,
+          "appstore_url": null,
+          "asset_rights": "original_design_planned"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.apple.com/apps/",
+    "https://support.apple.com/en-lamr/guide/deployment/depece748c41/web",
+    "https://apps.apple.com/vn/iphone/charts",
+    "https://apps.apple.com/vn/iphone/charts/6014?chart=top-free",
+    "https://apps.apple.com/vn/iphone/charts/6015?l=vi",
+    "https://storelift.net/charts/vn/all/free/",
+    "https://storelift.net/charts/vn/games/free/"
+  ],
+  "constraints": [
+    "Do not include audio, status bar, lock screen or other system tweak hooks in theme",
+    "Keep working Alpha 0.2 device build unchanged",
+    "No public redistribution of unlicensed extracted Apple/third-party assets",
+    "Dynamic icons and Settings inner icons require per-version verification",
+    "Build a fresh v0.3 icon-only theme independently of historical reference test pack"
+  ]
+}
